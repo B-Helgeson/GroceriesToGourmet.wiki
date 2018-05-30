@@ -7,7 +7,7 @@ Stretch goals would include saving favorite recipes and ingredients, calorie cou
 ## Notes from Cruz: 
 Lots of “closures” will be needed.
 
-**Steps Before We Begin Coding: **
+**Steps Before We Begin Coding:**
 1. Spec document 
 2. User stories
 3. Flow/choice diagram
