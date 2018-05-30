@@ -7,12 +7,12 @@ Stretch goals would include saving favorite recipes and ingredients, calorie cou
 ## Notes from Cruz: 
 Lots of “closures” will be needed.
 
-**To begin: **
+**Steps Before We Begin Coding: **
 1. Spec document 
 2. User stories
 3. Flow/choice diagram
-4. Selling point create an account 
-
+4. Consider the "call to action" to create an account
+5. Create solid wireframes
 
 ## Functionality and Features
 
