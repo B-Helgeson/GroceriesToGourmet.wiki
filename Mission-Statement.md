@@ -23,11 +23,11 @@ Lots of “closures” will be needed.
 4. Clean UI ("top 30 recipes in under 30 mins", pictures only)
 
 **Possibilities:**
-5. Likes/Dislikes on Ingredients
-6. Save/Re-Use Shopping List
+* Likes/Dislikes on Ingredients
+* Save/Re-Use Shopping List
 
 **Further Growth:**
-7. Calorie counts for recipes / week / etc.
-8. Likes / Dislikes on Recipes pulled from the API
-9. Comments on recipes/ingredients visible from other users
+* Calorie counts for recipes / week / etc.
+* Likes / Dislikes on Recipes pulled from the API
+* Comments on recipes/ingredients visible from other users
 
