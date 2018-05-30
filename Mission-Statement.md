@@ -14,18 +14,20 @@ Lots of “closures” will be needed.
 4. Selling point create an account 
 
 
+## Functionality and Features
+
 **Project Priorities:**
-1 - User Authentication via Database
-2 - Shopping List for ingredients/database
-3 - Recipe data via API
-4 - Clean UI ("top 30 recipes in under 30 mins", pictures only)
+1. User Authentication via Database
+2. Shopping List for ingredients/database
+3. Recipe data via API
+4. Clean UI ("top 30 recipes in under 30 mins", pictures only)
 
 **Possibilities:**
-5 - Likes/Dislikes on Ingredients
-6 - Save/Re-Use Shopping List
+5. Likes/Dislikes on Ingredients
+6. Save/Re-Use Shopping List
 
 **Further Growth:**
-7 - Calorie counts for recipes / week / etc.
-8 - Likes / Dislikes on Recipes pulled from the API
-9 - Comments on recipes/ingredients visible from other users
+7. Calorie counts for recipes / week / etc.
+8. Likes / Dislikes on Recipes pulled from the API
+9. Comments on recipes/ingredients visible from other users
 
