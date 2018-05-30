@@ -1,4 +1,4 @@
-# Technology and Notes:
+# Technology and Coding Notes
 
 ## Front End:
 
